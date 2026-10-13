@@ -166,6 +166,11 @@
     header.hero{padding:64px 0 24px;}
     .cta{padding:40px 24px;}
   }
+  /* Telefon: numret ovanför rubriken så att text och bilder får hela bredden (Judes besked 2026-10-13) */
+  @media(max-width:640px){
+    .step{grid-template-columns:minmax(0,1fr);gap:12px;padding:26px 0;}
+    .step-n{width:30px;height:30px;font-size:13px;}
+  }
 </style>
 </head>
 <body>
@@ -289,7 +294,7 @@
           <h3>Öppna Cowork och skriv din sökning</h3>
           <p>Gå tillbaka till <b>Claude-appen</b> och se till att du är i <b>Cowork</b>-läget, det är läget för längre uppgifter där Claude får jobba på egen hand. Det här är textrutan där du skriver. Klistra in prompten nedan och <b>byt ut det som står i hakparentes</b> mot dina egna uppgifter.</p>
           <figure class="fig">
-            <img src="images/claude-prompt-bar.png" alt="Claudes textruta där du klistrar in prompten">
+            <img src="images/claude-prompt-bar.png?v=2" alt="Claudes textruta där du klistrar in prompten">
             <figcaption>Steg 7 · Klistra in i textrutan i Claude</figcaption>
           </figure>
 
